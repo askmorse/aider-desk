@@ -486,6 +486,10 @@
     "getApiKeyLink": "Ottieni la chiave API Mistral",
     "apiKey": "Chiave API"
   },
+  "morse": {
+    "getApiKeyLink": "Ottieni la chiave API Morse",
+    "apiKey": "Chiave API"
+  },
   "kimiPlan": {
     "getApiKeyLink": "Ottieni la chiave API del piano Kimi Coding",
     "apiKey": "Chiave API"
@@ -618,6 +622,7 @@
     "llmapi": "API LLM",
     "minimax": "MiniMax",
     "mistral": "Mistral",
+    "morse": "Morse",
     "neuralwatt": "Neuralwatt",
     "ollama": "Ollama",
     "openai": "OpenAI",
