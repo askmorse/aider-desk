@@ -49,6 +49,13 @@
     }
   },
   "uiActions": {
+    "messageViewModeFull": "Message View Mode: Full",
+    "messageViewModeCompact": "Message View Mode: Compact",
+    "messageViewModeZen": "Message View Mode: Zen",
+    "messageStyleFull": "Message Style: Full",
+    "messageStyleClean": "Message Style: Clean",
+    "cycleMessageViewMode": "Cycle Message View Mode",
+    "toggleMessageStyle": "Toggle Message Style",
     "openModelSelector": "Open Model Selector",
     "changeAgentProfile": "Change Agent Profile",
     "setAutonomyMode": "Switch autonomy mode",
@@ -2042,6 +2049,7 @@
     "commit": "Commit unstaged changes to the repo",
     "context": "Switch to context mode. Ask for changes and Aider will add relevant files to the context",
     "compact": "Summarize the conversation",
+    "smart-compact": "Compacts the conversation deterministically using rule-based passes, without an LLM: summarizes tool results, file reads and edits to free up context space",
     "copy-context": "Copy the current chat context as markdown, suitable to paste into a web UI",
     "drop": "Remove files from the context to free up context space",
     "edit-last": "Edits the last user message",

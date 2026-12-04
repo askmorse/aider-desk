@@ -7,7 +7,12 @@
 - reduced extension UI requests when opening tasks by loading task-view components together
 - added Zen view mode showing condensed assistant activity
 - added clean message style option for a minimal look
-- added Morse provider
+- added command palette actions and rebindable shortcuts for message view mode and style
+- fixed dollar amounts like "$500 at $1k" being rendered as broken math formulas while keeping single-dollar LaTeX inline math working
+- added files outside the project to file autocompletion when they are added to context
+- added Spanish locale
+- fixed double border shown at the top of the tasks list when there are no pinned tasks
+- added Morse as first-class provider
 
 ## [0.94.0]
 
